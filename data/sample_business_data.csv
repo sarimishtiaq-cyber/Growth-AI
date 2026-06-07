@@ -1,0 +1,50 @@
+Date,Customer,Deal_ID,Revenue,Stage,Segment
+2025-01-05,Acme Corp,D-1001,12500,Closed Won,Enterprise
+2025-01-12,Beta LLC,D-1002,8200,Proposal,Mid-Market
+2025-01-18,Gamma Inc,D-1003,4500,Qualified,SMB
+2025-02-02,Acme Corp,D-1004,22000,Closed Won,Enterprise
+2025-02-14,Delta Co,D-1005,3100,Lead,SMB
+2025-02-20,Beta LLC,D-1006,9800,Closed Won,Mid-Market
+2025-03-01,Epsilon Ltd,D-1007,15600,Proposal,Enterprise
+2025-03-08,Gamma Inc,D-1008,5200,Closed Won,SMB
+2025-03-15,Zeta Group,D-1009,7400,Negotiation,Mid-Market
+2025-03-22,Acme Corp,D-1010,18900,Closed Won,Enterprise
+2025-04-03,Delta Co,D-1011,2800,Lead,SMB
+2025-04-10,Beta LLC,D-1012,11200,Closed Won,Mid-Market
+2025-04-18,Epsilon Ltd,D-1013,6700,Proposal,Enterprise
+2025-04-25,Gamma Inc,D-1014,3900,Qualified,SMB
+2025-05-02,Zeta Group,D-1015,9100,Closed Won,Mid-Market
+2025-05-09,Acme Corp,D-1016,24500,Closed Won,Enterprise
+2025-05-16,Delta Co,D-1017,4100,Proposal,SMB
+2025-05-23,Beta LLC,D-1018,7800,Negotiation,Mid-Market
+2025-05-30,Epsilon Ltd,D-1019,13400,Closed Won,Enterprise
+2025-06-05,Gamma Inc,D-1020,5600,Closed Won,SMB
+2025-06-12,Zeta Group,D-1021,6200,Proposal,Mid-Market
+2025-06-19,Acme Corp,D-1022,19800,Closed Won,Enterprise
+2025-06-26,Delta Co,D-1023,3300,Lead,SMB
+2025-07-03,Beta LLC,D-1024,10500,Closed Won,Mid-Market
+2025-07-10,Epsilon Ltd,D-1025,8900,Negotiation,Enterprise
+2025-07-17,Gamma Inc,D-1026,4800,Qualified,SMB
+2025-07-24,Zeta Group,D-1027,7200,Closed Won,Mid-Market
+2025-07-31,Acme Corp,D-1028,21200,Closed Won,Enterprise
+2025-08-07,Delta Co,D-1029,3600,Proposal,SMB
+2025-08-14,Beta LLC,D-1030,9400,Closed Won,Mid-Market
+2025-08-21,Epsilon Ltd,D-1031,11800,Proposal,Enterprise
+2025-08-28,Gamma Inc,D-1032,5100,Closed Won,SMB
+2025-09-04,Zeta Group,D-1033,6800,Negotiation,Mid-Market
+2025-09-11,Acme Corp,D-1034,23100,Closed Won,Enterprise
+2025-09-18,Delta Co,D-1035,2900,Lead,SMB
+2025-09-25,Beta LLC,D-1036,10100,Closed Won,Mid-Market
+2025-10-02,Epsilon Ltd,D-1037,14200,Closed Won,Enterprise
+2025-10-09,Gamma Inc,D-1038,4400,Proposal,SMB
+2025-10-16,Zeta Group,D-1039,8500,Closed Won,Mid-Market
+2025-10-23,Acme Corp,D-1040,26700,Closed Won,Enterprise
+2025-10-30,Delta Co,D-1041,3700,Qualified,SMB
+2025-11-06,Beta LLC,D-1042,11900,Closed Won,Mid-Market
+2025-11-13,Epsilon Ltd,D-1043,7600,Proposal,Enterprise
+2025-11-20,Gamma Inc,D-1044,5900,Closed Won,SMB
+2025-11-27,Zeta Group,D-1045,9300,Negotiation,Mid-Market
+2025-12-04,Acme Corp,D-1046,25400,Closed Won,Enterprise
+2025-12-11,Delta Co,D-1047,3200,Lead,SMB
+2025-12-18,Beta LLC,D-1048,10800,Closed Won,Mid-Market
+2025-12-25,Epsilon Ltd,D-1049,16100,Closed Won,Enterprise
